@@ -1,0 +1,5 @@
+{
+  "name": "NewsScan AI PDF Analyzer",
+  "description": "Upload PDF news documents, analyze them page-by-page using Gemini AI to extract summaries and categories, and export the results to Excel.",
+  "requestFramePermissions": []
+}
